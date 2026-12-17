@@ -1,22 +1,12 @@
 {
-"name": "TASLEEH | نظام المصنع وبوابة الأبراج",
-"short_name": "TASLEEH",
-"description": "نظام إدارة المصنع وبوابة طلبات الأبراج والمشاريع المتكامل",
-"id": "/Tasleeh-workshop/",
-"start_url": "/Tasleeh-workshop/",
-"scope": "/Tasleeh-workshop/",
-"display": "standalone",
-"background_color": "#0b0f19",
-"theme_color": "#08284a",
-"orientation": "portrait-primary",
-"lang": "ar",
-"dir": "rtl",
-"icons": [
-{
-"src": "https://cdn-icons-png.flaticon.com/512/1048/1048953.png",
-"sizes": "512x512",
-"type": "image/png",
-"purpose": "any maskable"
-}
-]
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Tasleeh workshop",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Tasleeh",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "نظام ادارة المصنع"
 }
