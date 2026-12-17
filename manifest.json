@@ -1,9 +1,9 @@
 {
 "name": "TASLEEH | نظام المصنع وبوابة الأبراج",
 "short_name": "TASLEEH",
-"id": "./",
-"start_url": "./",
-"scope": "./",
+"id": "/Tasleeh-workshop/",
+"start_url": "/Tasleeh-workshop/",
+"scope": "/Tasleeh-workshop/",
 "display": "standalone",
 "background_color": "#0b0f19",
 "theme_color": "#08284a",
